@@ -1,11 +1,11 @@
-// import React, { use } from 'react';
+import React, { use } from 'react';
 
 import { Link } from "react-router";
 
 const OurApp = ({ singleAppData }) => {
     // const appData = use()
     // console.log(appData);
-    console.log(singleAppData);
+    // console.log(singleAppData);
     const { id, image, title, description, downloads, ratingAvg } = singleAppData
 
     return (

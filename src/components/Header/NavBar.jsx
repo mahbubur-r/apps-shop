@@ -3,10 +3,9 @@ import { Link } from 'react-router';
 
 const NavBar = () => {
     const links = <>
-        
         <Link to='/'><li className='ml-4 text-xl font-semibold text-transparent bg-clip-text bg-gradient-to-r from-[#632EE3] to-[#9F62F2]'>Home</li></Link>
         <Link to='/apps'><li className='ml-4 text-xl font-semibold'>Apps</li></Link>
-        <li className='ml-4 text-xl font-semibold'>Installation</li>
+        <li className='ml-4 text-xl font-semibold'>Installation</li>   
     </>
     return (
         <div className="border-2 border-red-500 navbar bg-base-100 shadow-sm">

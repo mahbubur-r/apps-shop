@@ -3,7 +3,7 @@ import OurApp from '../OurApp/OurApp';
 import { Link } from 'react-router';
 
 const OurApps = ({ appsData }) => {
-    console.log(appsData);
+    // console.log(appsData);
     const top8Apps = appsData.slice(0, 8); // Show only first 8 apps
 
     return (

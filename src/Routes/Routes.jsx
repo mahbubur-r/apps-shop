@@ -12,21 +12,22 @@ export const router = createBrowserRouter([
     Component: Root,
     errorElement: <ErrorPage></ErrorPage>,
     children: [
-        {
-            index: true,
-            loader: ()=> fetch('appsData.json'),
-            path: "/",
-            Component: Home,
-        },
-        {
-          path: '/apps',
-          Component: AllApps
-        },
-        {
-          path:'/appDetails/:id',
-          loader: ()=> fetch('appsData.json'),
-          Component: AppDetails
-        }
+      {
+        index: true,
+        loader: () => fetch('appsData.json'),
+        Component: Home,
+      },
+      {
+        path: '/apps',
+        loader: () => fetch("/appsData.json"),
+        Component: AllApps
+      },
+      {
+        path: '/appDetails/:id',
+        loader: () => fetch('appsData.json'),
+        Component: AppDetails
+      }
+  
     ]
   },
 ]);

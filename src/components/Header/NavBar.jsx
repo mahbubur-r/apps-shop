@@ -1,9 +1,11 @@
 import React from 'react';
+import { Link } from 'react-router';
 
 const NavBar = () => {
     const links = <>
-        <li className='ml-4 text-xl font-semibold text-transparent bg-clip-text bg-gradient-to-r from-[#632EE3] to-[#9F62F2]'>Home</li>
-        <li className='ml-4 text-xl font-semibold'>About</li>
+        
+        <Link to='/'><li className='ml-4 text-xl font-semibold text-transparent bg-clip-text bg-gradient-to-r from-[#632EE3] to-[#9F62F2]'>Home</li></Link>
+        <Link to='/apps'><li className='ml-4 text-xl font-semibold'>Apps</li></Link>
         <li className='ml-4 text-xl font-semibold'>Installation</li>
     </>
     return (

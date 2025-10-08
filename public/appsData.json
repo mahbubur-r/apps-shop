@@ -9,6 +9,7 @@
     "reviews": 4300,
     "ratingAvg": 4.7,
     "downloads": "8.2M",
+    "appDetails": "NeuroNet is a cutting-edge AI platform designed to optimize business operations and decision-making processes. It leverages advanced neural networks to automate repetitive tasks, provide predictive analytics, and deliver actionable insights. With integrations for enterprise software and intuitive dashboards, NeuroNet empowers teams to make smarter, faster, and more data-driven decisions across organizations of any size. NeuroNet is a cutting-edge AI platform designed to optimize business operations and decision-making processes. It leverages advanced neural networks to automate repetitive tasks, provide predictive analytics, and deliver actionable insights. With integrations for enterprise software and intuitive dashboards, NeuroNet empowers teams to make smarter, faster, and more data-driven decisions across organizations of any size.",
     "ratings": [
       { "name": "1 star", "count": 90 },
       { "name": "2 star", "count": 120 },
@@ -27,6 +28,7 @@
     "reviews": 2200,
     "ratingAvg": 4.4,
     "downloads": "4.5M",
+    "appDetails": "BlockBase is a secure blockchain wallet and analytics platform built for managing digital assets safely and efficiently. It provides real-time transaction tracking, portfolio insights, and multi-layer encryption to ensure maximum security. BlockBase integrates seamlessly with major cryptocurrencies, exchanges, and DeFi platforms, giving users a powerful tool to manage their blockchain investments confidently. BlockBase is a secure blockchain wallet and analytics platform built for managing digital assets safely and efficiently. It provides real-time transaction tracking, portfolio insights, and multi-layer encryption to ensure maximum security. BlockBase integrates seamlessly with major cryptocurrencies, exchanges, and DeFi platforms, giving users a powerful tool to manage their blockchain investments confidently.",
     "ratings": [
       { "name": "1 star", "count": 150 },
       { "name": "2 star", "count": 200 },
@@ -45,6 +47,7 @@
     "reviews": 5100,
     "ratingAvg": 4.5,
     "downloads": "9.7M",
+    "appDetails": "SkySync is a comprehensive cloud storage and synchronization platform designed for individuals and teams. It ensures files are securely stored, accessible across multiple devices, and automatically synced in real-time. With advanced sharing options, collaboration tools, and cloud-based security features, SkySync simplifies document management and enhances productivity in both personal and professional environments. SkySync is a comprehensive cloud storage and synchronization platform designed for individuals and teams. It ensures files are securely stored, accessible across multiple devices, and automatically synced in real-time. With advanced sharing options, collaboration tools, and cloud-based security features, SkySync simplifies document management and enhances productivity in both personal and professional environments.",
     "ratings": [
       { "name": "1 star", "count": 200 },
       { "name": "2 star", "count": 280 },
@@ -63,6 +66,7 @@
     "reviews": 3400,
     "ratingAvg": 4.6,
     "downloads": "6.3M",
+    "appDetails": "SmartGrid is an IoT management platform that allows businesses and consumers to monitor and control smart devices efficiently. With real-time data visualization, predictive maintenance alerts, and automation features, SmartGrid enhances operational efficiency and reduces energy costs. Its secure cloud infrastructure and scalable integrations make it ideal for managing large networks of IoT devices with ease. SmartGrid is an IoT management platform that allows businesses and consumers to monitor and control smart devices efficiently. With real-time data visualization, predictive maintenance alerts, and automation features, SmartGrid enhances operational efficiency and reduces energy costs. Its secure cloud infrastructure and scalable integrations make it ideal for managing large networks of IoT devices with ease.",
     "ratings": [
       { "name": "1 star", "count": 100 },
       { "name": "2 star", "count": 150 },
@@ -81,6 +85,7 @@
     "reviews": 6800,
     "ratingAvg": 4.8,
     "downloads": "12M",
+    "appDetails": "CodeMate is a collaborative development environment designed for software teams. It combines real-time code editing, AI-assisted debugging, and integrated version control to streamline the software development lifecycle. CodeMate enhances collaboration by allowing multiple developers to work simultaneously while ensuring high code quality through automated suggestions and intelligent insights. CodeMate is a collaborative development environment designed for software teams. It combines real-time code editing, AI-assisted debugging, and integrated version control to streamline the software development lifecycle. CodeMate enhances collaboration by allowing multiple developers to work simultaneously while ensuring high code quality through automated suggestions and intelligent insights.",
     "ratings": [
       { "name": "1 star", "count": 180 },
       { "name": "2 star", "count": 200 },
@@ -99,6 +104,7 @@
     "reviews": 2500,
     "ratingAvg": 4.5,
     "downloads": "5M",
+    "appDetails": "VaultX is a state-of-the-art data security application designed to protect enterprise information. It offers advanced encryption algorithms, secure cloud storage, and access control mechanisms. VaultX simplifies regulatory compliance while providing detailed analytics and monitoring tools, ensuring sensitive data remains protected across multiple platforms. VaultX is a state-of-the-art data security application designed to protect enterprise information. It offers advanced encryption algorithms, secure cloud storage, and access control mechanisms. VaultX simplifies regulatory compliance while providing detailed analytics and monitoring tools, ensuring sensitive data remains protected across multiple platforms.",
     "ratings": [
       { "name": "1 star", "count": 120 },
       { "name": "2 star", "count": 160 },
@@ -117,6 +123,7 @@
     "reviews": 2900,
     "ratingAvg": 4.3,
     "downloads": "3.4M",
+    "appDetails": "VirtuView is an immersive virtual reality platform that enables users to view, create, and share 3D experiences. With intuitive tools for modeling and rendering, VirtuView allows designers, educators, and gamers to craft interactive VR content seamlessly. Its compatibility with VR headsets and cross-platform sharing makes it a versatile tool for creative and professional applications. VirtuView is an immersive virtual reality platform that enables users to view, create, and share 3D experiences. With intuitive tools for modeling and rendering, VirtuView allows designers, educators, and gamers to craft interactive VR content seamlessly. Its compatibility with VR headsets and cross-platform sharing makes it a versatile tool for creative and professional applications.",
     "ratings": [
       { "name": "1 star", "count": 200 },
       { "name": "2 star", "count": 300 },
@@ -135,6 +142,7 @@
     "reviews": 3700,
     "ratingAvg": 4.6,
     "downloads": "6.7M",
+    "appDetails": "DataForge is a robust machine learning platform for data scientists and AI engineers. It provides tools for model development, training, deployment, and visualization, all within a collaborative workspace. With automated data preprocessing, performance analytics, and integration with popular ML frameworks, DataForge accelerates AI innovation across teams of any size. DataForge is a robust machine learning platform for data scientists and AI engineers. It provides tools for model development, training, deployment, and visualization, all within a collaborative workspace. With automated data preprocessing, performance analytics, and integration with popular ML frameworks, DataForge accelerates AI innovation across teams of any size.",
     "ratings": [
       { "name": "1 star", "count": 100 },
       { "name": "2 star", "count": 180 },
@@ -153,6 +161,7 @@
     "reviews": 4200,
     "ratingAvg": 4.7,
     "downloads": "8.5M",
+    "appDetails": "BotCore is a comprehensive chatbot development and deployment platform. It allows businesses to design, train, and monitor intelligent bots for customer support, marketing automation, and internal operations. BotCore’s AI-driven insights and cross-platform integrations ensure chatbots provide accurate, personalized, and efficient interactions across multiple channels. BotCore is a comprehensive chatbot development and deployment platform. It allows businesses to design, train, and monitor intelligent bots for customer support, marketing automation, and internal operations. BotCore’s AI-driven insights and cross-platform integrations ensure chatbots provide accurate, personalized, and efficient interactions across multiple channels.",
     "ratings": [
       { "name": "1 star", "count": 150 },
       { "name": "2 star", "count": 200 },
@@ -171,6 +180,7 @@
     "reviews": 1800,
     "ratingAvg": 4.2,
     "downloads": "3M",
+    "appDetails": "TechAssist is a remote support and IT management tool designed for both businesses and individual users. It offers system monitoring, troubleshooting, and secure remote access, simplifying technical support and maintenance. TechAssist’s intuitive dashboard and multi-device compatibility streamline issue resolution and enhance operational efficiency. TechAssist is a remote support and IT management tool designed for both businesses and individual users. It offers system monitoring, troubleshooting, and secure remote access, simplifying technical support and maintenance. TechAssist’s intuitive dashboard and multi-device compatibility streamline issue resolution and enhance operational efficiency.",
     "ratings": [
       { "name": "1 star", "count": 120 },
       { "name": "2 star", "count": 150 },
@@ -189,6 +199,7 @@
     "reviews": 3300,
     "ratingAvg": 4.5,
     "downloads": "4.7M",
+    "appDetails": "ServerLink is a powerful server monitoring and management platform for IT professionals. It provides real-time performance tracking, load balancing, and detailed analytics to optimize infrastructure operations. With automation tools and multi-server support, ServerLink ensures reliable uptime and enhanced operational efficiency. ServerLink is a powerful server monitoring and management platform for IT professionals. It provides real-time performance tracking, load balancing, and detailed analytics to optimize infrastructure operations. With automation tools and multi-server support, ServerLink ensures reliable uptime and enhanced operational efficiency.",
     "ratings": [
       { "name": "1 star", "count": 140 },
       { "name": "2 star", "count": 200 },
@@ -207,6 +218,7 @@
     "reviews": 2700,
     "ratingAvg": 4.6,
     "downloads": "5.6M",
+    "appDetails": "DataVault is a cloud-based database management platform that simplifies storing, analyzing, and visualizing large datasets. With secure access, real-time monitoring, and integration with popular BI tools, DataVault empowers organizations to make informed decisions faster while ensuring data integrity and security. DataVault is a cloud-based database management platform that simplifies storing, analyzing, and visualizing large datasets. With secure access, real-time monitoring, and integration with popular BI tools, DataVault empowers organizations to make informed decisions faster while ensuring data integrity and security.",
     "ratings": [
       { "name": "1 star", "count": 100 },
       { "name": "2 star", "count": 140 },
@@ -225,6 +237,7 @@
     "reviews": 3100,
     "ratingAvg": 4.3,
     "downloads": "4.2M",
+    "appDetails": "NetSpeedX is a network optimization and performance monitoring app focused on 5G and high-speed connectivity. It provides real-time metrics, diagnostics, and recommendations to ensure optimal network performance. NetSpeedX helps individuals and businesses troubleshoot latency, bandwidth, and connectivity issues efficiently. NetSpeedX is a network optimization and performance monitoring app focused on 5G and high-speed connectivity. It provides real-time metrics, diagnostics, and recommendations to ensure optimal network performance. NetSpeedX helps individuals and businesses troubleshoot latency, bandwidth, and connectivity issues efficiently.",
     "ratings": [
       { "name": "1 star", "count": 150 },
       { "name": "2 star", "count": 250 },
@@ -243,6 +256,7 @@
     "reviews": 4800,
     "ratingAvg": 4.6,
     "downloads": "7.3M",
+    "appDetails": "AppSphere is an advanced mobile app development platform that enables creators to build, preview, and deploy apps across multiple platforms. It offers an intuitive drag-and-drop interface, real-time collaboration, and deployment tools that streamline development workflows. AppSphere empowers both beginners and professional developers to deliver high-quality mobile applications efficiently. AppSphere is an advanced mobile app development platform that enables creators to build, preview, and deploy apps across multiple platforms. It offers an intuitive drag-and-drop interface, real-time collaboration, and deployment tools that streamline development workflows. AppSphere empowers both beginners and professional developers to deliver high-quality mobile applications efficiently.",
     "ratings": [
       { "name": "1 star", "count": 200 },
       { "name": "2 star", "count": 230 },
@@ -261,12 +275,108 @@
     "reviews": 6100,
     "ratingAvg": 4.8,
     "downloads": "15M",
+    "appDetails": "DevDesk is an all-in-one workspace designed specifically for software developers and engineering teams. It streamlines project management, code collaboration, deployment, and debugging — all within a unified, intuitive interface. Its AI-assisted features automate code reviews and provide intelligent insights to optimize performance and collaboration efficiency across teams of any size. With integrations for GitHub, Docker, and cloud platforms, DevDesk transforms how developers plan, write, and ship code with unprecedented speed and accuracy. DevDesk is an all-in-one workspace designed specifically for software developers and engineering teams. It streamlines project management, code collaboration, deployment, and debugging — all within a unified, intuitive interface. Its AI-assisted features automate code reviews and provide intelligent insights to optimize performance and collaboration efficiency across teams of any size. With integrations for GitHub, Docker, and cloud platforms, DevDesk transforms how developers plan, write, and ship code with unprecedented speed and accuracy.",
     "ratings": [
       { "name": "1 star", "count": 200 },
       { "name": "2 star", "count": 300 },
       { "name": "3 star", "count": 500 },
       { "name": "4 star", "count": 1500 },
       { "name": "5 star", "count": 3600 }
+    ]
+  },
+  {
+    "image": "https://img.icons8.com/color/512/5g.png",
+    "title": "SkySync",
+    "companyName": "CloudNova",
+    "id": 16,
+    "description": "Seamless cloud storage and file synchronization across all devices.",
+    "size": 104,
+    "reviews": 5100,
+    "ratingAvg": 4.5,
+    "downloads": "9.7M",
+    "appDetails": "SkySync is a comprehensive cloud storage and synchronization platform designed for individuals and teams. It ensures files are securely stored, accessible across multiple devices, and automatically synced in real-time. With advanced sharing options, collaboration tools, and cloud-based security features, SkySync simplifies document management and enhances productivity in both personal and professional environments. SkySync is a comprehensive cloud storage and synchronization platform designed for individuals and teams. It ensures files are securely stored, accessible across multiple devices, and automatically synced in real-time. With advanced sharing options, collaboration tools, and cloud-based security features, SkySync simplifies document management and enhances productivity in both personal and professional environments.",
+    "ratings": [
+      { "name": "1 star", "count": 200 },
+      { "name": "2 star", "count": 280 },
+      { "name": "3 star", "count": 600 },
+      { "name": "4 star", "count": 1500 },
+      { "name": "5 star", "count": 2520 }
+    ]
+  },
+  {
+    "image": "https://img.icons8.com/color/512/artificial-intelligence.png",
+    "title": "DataVault",
+    "companyName": "CloudMatrix",
+    "id": 17,
+    "description": "Cloud database management and real-time data visualization tool.",
+    "size": 112,
+    "reviews": 2700,
+    "ratingAvg": 4.6,
+    "downloads": "5.6M",
+    "appDetails": "DataVault is a cloud-based database management platform that simplifies storing, analyzing, and visualizing large datasets. With secure access, real-time monitoring, and integration with popular BI tools, DataVault empowers organizations to make informed decisions faster while ensuring data integrity and security. DataVault is a cloud-based database management platform that simplifies storing, analyzing, and visualizing large datasets. With secure access, real-time monitoring, and integration with popular BI tools, DataVault empowers organizations to make informed decisions faster while ensuring data integrity and security.",
+    "ratings": [
+      { "name": "1 star", "count": 100 },
+      { "name": "2 star", "count": 140 },
+      { "name": "3 star", "count": 300 },
+      { "name": "4 star", "count": 800 },
+      { "name": "5 star", "count": 1360 }
+    ]
+  },
+  {
+    "image": "https://img.icons8.com/color/512/5g.png",
+    "title": "NetSpeedX",
+    "companyName": "HyperLink Systems",
+    "id": 18,
+    "description": "5G and network performance optimizer for mobile and desktop.",
+    "size": 85,
+    "reviews": 3100,
+    "ratingAvg": 4.3,
+    "downloads": "4.2M",
+    "appDetails": "NetSpeedX is a network optimization and performance monitoring app focused on 5G and high-speed connectivity. It provides real-time metrics, diagnostics, and recommendations to ensure optimal network performance. NetSpeedX helps individuals and businesses troubleshoot latency, bandwidth, and connectivity issues efficiently. NetSpeedX is a network optimization and performance monitoring app focused on 5G and high-speed connectivity. It provides real-time metrics, diagnostics, and recommendations to ensure optimal network performance. NetSpeedX helps individuals and businesses troubleshoot latency, bandwidth, and connectivity issues efficiently.",
+    "ratings": [
+      { "name": "1 star", "count": 150 },
+      { "name": "2 star", "count": 250 },
+      { "name": "3 star", "count": 400 },
+      { "name": "4 star", "count": 800 },
+      { "name": "5 star", "count": 1500 }
+    ]
+  },
+  {
+    "image": "https://img.icons8.com/color/512/robot-2.png",
+    "title": "BotCore",
+    "companyName": "AutoSys Labs",
+    "id": 19,
+    "description": "Develop, deploy, and monitor intelligent chatbots for multiple platforms.",
+    "size": 90,
+    "reviews": 4200,
+    "ratingAvg": 4.7,
+    "downloads": "8.5M",
+    "appDetails": "BotCore is a comprehensive chatbot development and deployment platform. It allows businesses to design, train, and monitor intelligent bots for customer support, marketing automation, and internal operations. BotCore’s AI-driven insights and cross-platform integrations ensure chatbots provide accurate, personalized, and efficient interactions across multiple channels. BotCore is a comprehensive chatbot development and deployment platform. It allows businesses to design, train, and monitor intelligent bots for customer support, marketing automation, and internal operations. BotCore’s AI-driven insights and cross-platform integrations ensure chatbots provide accurate, personalized, and efficient interactions across multiple channels.",
+    "ratings": [
+      { "name": "1 star", "count": 150 },
+      { "name": "2 star", "count": 200 },
+      { "name": "3 star", "count": 400 },
+      { "name": "4 star", "count": 900 },
+      { "name": "5 star", "count": 2550 }
+    ]
+  },
+  {
+    "image": "https://img.icons8.com/color/512/server.png",
+    "title": "ServerLink",
+    "companyName": "NetCraft",
+    "id": 20,
+    "description": "Server monitoring, load balancing, and analytics all in one dashboard.",
+    "size": 125,
+    "reviews": 3300,
+    "ratingAvg": 4.5,
+    "downloads": "4.7M",
+    "appDetails": "ServerLink is a powerful server monitoring and management platform for IT professionals. It provides real-time performance tracking, load balancing, and detailed analytics to optimize infrastructure operations. With automation tools and multi-server support, ServerLink ensures reliable uptime and enhanced operational efficiency. ServerLink is a powerful server monitoring and management platform for IT professionals. It provides real-time performance tracking, load balancing, and detailed analytics to optimize infrastructure operations. With automation tools and multi-server support, ServerLink ensures reliable uptime and enhanced operational efficiency.",
+    "ratings": [
+      { "name": "1 star", "count": 140 },
+      { "name": "2 star", "count": 200 },
+      { "name": "3 star", "count": 400 },
+      { "name": "4 star", "count": 900 },
+      { "name": "5 star", "count": 1660 }
     ]
   }
 ]

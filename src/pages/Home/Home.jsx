@@ -12,7 +12,6 @@ const Home = () => {
         <div>
             <Banner></Banner>
             <OurApps appsData={appsData}></OurApps>
-            
         </div>
     );
 };

@@ -1,0 +1,29 @@
+// import React, { use } from 'react';
+
+const OurApp = ({ singleAppData }) => {
+    // const appData = use()
+    // console.log(appData);
+    console.log(singleAppData);
+    const {image, title, description, downloads, ratingAvg} = singleAppData
+
+    return (
+        <div>
+            <div className="card bg-base-100 w-96 shadow-sm border p-5">
+                <figure className="p-4 bg-gray-100 w-2/3 mx-auto mt-2">
+                    <img className="h-[150px]" src={image} alt="Shoes" />
+                </figure>
+
+                <div className="card-body">
+                    <h2 className="card-title text-center">{title}</h2>
+                    <p>{description}</p>
+                    <div className="card-actions flex justify-between items-center">
+                        <button className="btn bg-[#F1F5E8] text-[#00D390]"><i class="fa-solid fa-download"></i> {downloads}</button>
+                        <button className="btn bg-[#FFF0E1] text-[#FF8811]"><i class="fa-solid fa-star"></i> {ratingAvg}</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    );
+};
+
+export default OurApp;

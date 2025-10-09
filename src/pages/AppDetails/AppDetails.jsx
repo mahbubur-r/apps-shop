@@ -1,23 +1,46 @@
 import React from 'react';
 import { useLoaderData, useParams } from 'react-router';
 import { addToStoreDb } from '../../Utility/addToDb';
+import Swal from 'sweetalert2'
+import withReactContent from 'sweetalert2-react-content'
+import {
+    BarChart,
+    Bar,
+    XAxis,
+    YAxis,
+    CartesianGrid,
+    Tooltip,
+    ResponsiveContainer,
+} from "recharts";
+
+
+const MySwal = withReactContent(Swal)
 
 const AppDetails = () => {
     const { id } = useParams();
     const appId = parseInt(id)
     const data = useLoaderData();
     const singleAppData = data.find(app => app.id === appId)
-    const { image, title, description, appDetails, downloads, ratingAvg,reviews,size, companyName } = singleAppData;
+    const { image, title, description, appDetails, downloads, ratingAvg, reviews, size, companyName } = singleAppData;
+    const ratingsData = singleAppData.ratings;
+    const sortedRatings = [...ratingsData].reverse();
 
-    const handleInstall = id =>{
+
+
+    const handleInstall = id => {
         // Stored woth Id
         // where to store
         // array or collection
         // if installed then show a alert
         // if book not exist then push in the collection or array
-        addToStoreDb(id)
+
+        Swal.fire({
+            title: "Installation Completed!",
+            icon: "success",
+            draggable: true
+        });
     }
-    
+
 
 
     return (
@@ -47,14 +70,46 @@ const AppDetails = () => {
                         </div>
                     </div>
                     <div className="card-actions mt-5">
-                        <button onClick={()=> handleInstall(id)} className="btn rounded-lg text-white bg-[#00d390]">Install Now ({size}MB)</button>
+
+                        <button onClick={() => handleInstall(id)} className="btn text-2xl font-bold rounded-lg text-black bg-[#00d390]">Install ({size}MB)</button>
                     </div>
                 </div>
             </div>
+
+            {ratingsData && (
+                <div className="p-4 mt-6">
+                    <h2 className="text-2xl font-semibold mb-4">User Ratings Breakdown</h2>
+                    <div className="w-full h-80">
+                        <ResponsiveContainer>
+                            <BarChart
+                                data={sortedRatings}
+                                layout="vertical"  
+                                margin={{ top: 20, right: 30, left: 20, bottom: 5 }}
+                            >
+                                <CartesianGrid strokeDasharray="3 3" />
+                                <XAxis type="number" /> 
+                                <YAxis dataKey="name" type="category" width={80} /> 
+                                <Tooltip />
+                                <Bar
+                                    dataKey="count"
+                                    fill="#ff8811"
+                                    radius={[0, 6, 6, 0]} 
+                                    animationBegin={200}
+                                    animationDuration={1200}
+                                    animationEasing="ease-out"
+                                />
+                            </BarChart>
+                        </ResponsiveContainer>
+                    </div>
+                </div>
+            )}
+
+
             <div className='p-4 '>
                 <h2 className='text-2xl font-semibold'>Description</h2>
                 <p className='mt-3 text-lg text-[#627382] text-justify'>{appDetails}</p>
             </div>
+
         </div>
     );
 };

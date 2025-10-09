@@ -22,7 +22,7 @@ const NavBar = () => {
                 </div>
                 <div className='flex justify-between items-center md:ml-10'>
                     <img className='h-[40px] w-[40px]' src="/logo.png" alt="" />
-                    <p className="font-bold text-xl text-transparent bg-clip-text bg-gradient-to-r from-[#632EE3] to-[#9F62F2]">HERO.IO</p>
+                    <p className="font-bold md:ml-2 text-xl md:text-2xl text-transparent bg-clip-text bg-gradient-to-r from-[#632EE3] to-[#9F62F2]">Apps Shop</p>
                 </div>
             </div>
             <div className="navbar-center hidden lg:flex">

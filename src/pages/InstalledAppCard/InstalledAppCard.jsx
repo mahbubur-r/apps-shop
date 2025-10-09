@@ -1,7 +1,7 @@
 import React from 'react';
 
-const InstalledAppCard = ({ appData }) => {
-    const { image, title, description, downloads, ratingAvg,size } = appData
+const InstalledAppCard = ({ appData, onUninstall }) => {
+    const { image, title, description, downloads, ratingAvg,size,id } = appData
     return (
         <div className='border border-gray-300 rounded-xl flex flex-col md:flex-row justify-between items-center md:mt-5 md:mx-5 md:px-4 mx-auto'>
             <div className='flex justify-between items-center gap-7 '>
@@ -17,7 +17,12 @@ const InstalledAppCard = ({ appData }) => {
                     </div>
                 </div>
             </div>
-            <button className="mb-5 md:mb-1 btn rounded-lg text-white bg-[#00d390]">Uninstall</button>
+            <button
+                className="mb-5 md:mb-1 btn rounded-lg text-white bg-[#00d390]"
+                onClick={() => onUninstall(id)}
+            >
+                Uninstall
+            </button>
         </div>
     );
 };

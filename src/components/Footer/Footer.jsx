@@ -6,7 +6,7 @@ const Footer = () => {
             <div className=' flex justify-between md:ml-10 items-center'>
                 <div className='flex justify-between items-center ml-2 md:ml-10'>
                     <img className='h-[40px] w-[40px]' src="/logo.png" alt="" />
-                    <p className=" ml-3 font-bold text-xl text-white">HERO.IO</p>
+                    <p className=" ml-3 font-bold text-xl text-white">Apps Shop</p>
                 </div>
                 
                 <div className='footer-card items-center md:w-[170px] mr-2 mt-3 md:mt-10'>

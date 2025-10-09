@@ -19,7 +19,7 @@ const Banner = () => {
                 </div>
             </div>
 
-            <div className='border-2 border-red-500 bg-gradient-to-r from-[#632EE3] to-[#9F62F2] pb-5 md:h-[400px] mx-auto mt-10'>
+            <div className='pt-1 bg-gradient-to-r from-[#632EE3] to-[#9F62F2] pb-5 md:h-[400px] mx-auto mt-10'>
                 <h1 className='text-5xl font-bold text-center mt-15 text-white'>Trusted by Millions, Built for You</h1>
 
                 <div className='flex flex-col md:flex-row justify-center md:gap-25 items-center mt-10'>

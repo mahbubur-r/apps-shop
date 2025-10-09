@@ -1,12 +1,23 @@
 import React from 'react';
 import { useLoaderData, useParams } from 'react-router';
+import { addToStoreDb } from '../../Utility/addToDb';
 
 const AppDetails = () => {
     const { id } = useParams();
     const appId = parseInt(id)
     const data = useLoaderData();
     const singleAppData = data.find(app => app.id === appId)
-    const { image, title, description, appDetails, downloads, ratingAvg,reviews,size, companyName } = singleAppData
+    const { image, title, description, appDetails, downloads, ratingAvg,reviews,size, companyName } = singleAppData;
+
+    const handleInstall = id =>{
+        // Stored woth Id
+        // where to store
+        // array or collection
+        // if installed then show a alert
+        // if book not exist then push in the collection or array
+        addToStoreDb(id)
+    }
+    
 
 
     return (
@@ -17,7 +28,7 @@ const AppDetails = () => {
                 <div className="mt-5 p-4">
                     <h1 className="text-3xl font-bold">{title}</h1>
                     <p className='text-lg text-[#627382]'>{description}</p>
-                    <h3 className='text-xl border-b border-gray-300 pb-2'>Developed by: {companyName}</h3>
+                    <h3 className='text-lg font-normal border-b border-gray-300 pb-2'>Developed by: {companyName}</h3>
                     <div className="mt-15 gap-5 flex justify-between items-center">
                         <div className='text-center'>
                             <i class="fa-solid text-[#00d390] text-xl fa-download"></i>
@@ -36,7 +47,7 @@ const AppDetails = () => {
                         </div>
                     </div>
                     <div className="card-actions mt-5">
-                        <button className="btn rounded-lg text-white bg-[#00d390]">Install Now ({size}MB)</button>
+                        <button onClick={()=> handleInstall(id)} className="btn rounded-lg text-white bg-[#00d390]">Install Now ({size}MB)</button>
                     </div>
                 </div>
             </div>

@@ -2,7 +2,7 @@ import React from 'react';
 
 const Footer = () => {
     return (
-        <div className='border-2 border-red-500 text-white bg-[#000000] md:mt-10 md:max-w-[2500px] md:h-[300px] mx-auto'>
+        <div className='text-white bg-[#000000] md:mt-10 md:max-w-[2500px] md:h-[300px] mx-auto'>
             <div className=' flex justify-between md:ml-10 items-center'>
                 <div className='flex justify-between items-center ml-2 md:ml-10'>
                     <img className='h-[40px] w-[40px]' src="/src/assets/logo.png" alt="" />

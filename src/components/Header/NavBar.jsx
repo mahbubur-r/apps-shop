@@ -1,17 +1,17 @@
 import React from 'react';
-import { Link } from 'react-router';
+import { Link, Links } from 'react-router';
 
 const NavBar = () => {
     const links = <>
         <Link to='/'><li className='ml-4 text-xl font-semibold text-transparent bg-clip-text bg-gradient-to-r from-[#632EE3] to-[#9F62F2]'>Home</li></Link>
         <Link to='/apps'><li className='ml-4 text-xl font-semibold'>Apps</li></Link>
-        <li className='ml-4 text-xl font-semibold'>Installation</li>   
+        <Link to='installed'><li className='ml-4 text-xl font-semibold'>Installed</li> </Link>  
     </>
     return (
-        <div className="border-2 border-red-500 navbar bg-base-100 shadow-sm">
+        <div className="navbar bg-base-100 shadow-sm">
             <div className="navbar-start">
                 <div className="dropdown">
-                    <div tabIndex={0} role="button" className="btn btn-ghost lg:hidden">
+                    <div tabIndex={0} role="button" className="btn btn-ghost md:hidden">
                         <svg xmlns="http://www.w3.org/2000/svg" className="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor"> <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M4 6h16M4 12h8m-8 6h16" /> </svg>
                     </div>
                     <ul
@@ -20,7 +20,7 @@ const NavBar = () => {
                         {links}
                     </ul>
                 </div>
-                <div className='flex justify-between items-center ml-10'>
+                <div className='flex justify-between items-center md:ml-10'>
                     <img className='h-[40px] w-[40px]' src="/src/assets/logo.png" alt="" />
                     <p className="font-bold text-xl text-transparent bg-clip-text bg-gradient-to-r from-[#632EE3] to-[#9F62F2]">HERO.IO</p>
                 </div>

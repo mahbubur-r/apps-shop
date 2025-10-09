@@ -12,7 +12,7 @@ const AllApps = () => {
 
     return (
         <div className="mt-10 px-4 md:mr-6">
-            <div className="flex justify-between items-center">
+            <div className="flex flex-col md:flex-row justify-between items-center">
                 <h2 className="text-3xl font-bold text-center mb-4"> Total {filteredApps.length} Apps Found {" "}</h2>
 
                 <div className="flex justify-center mb-6">

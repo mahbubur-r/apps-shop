@@ -12,9 +12,9 @@ const Footer = () => {
                 <div className='footer-card items-center md:w-[170px] mr-2 mt-3 md:mt-10'>
                     <h2 className='font-bold'>Social Links</h2>
                     <div className='flex items-center ml-4 mt-2'>
-                        <i class="mr-2 fa-brands fa-x-twitter"></i>
-                        <i class="mr-2 fa-brands fa-linkedin"></i>
-                        <i class="mr-2 fa-brands fa-facebook"></i>
+                        <i className="mr-2 fa-brands fa-x-twitter"></i>
+                        <i className="mr-2 fa-brands fa-linkedin"></i>
+                        <i className="mr-2 fa-brands fa-facebook"></i>
                     </div>
                 </div>
             </div>

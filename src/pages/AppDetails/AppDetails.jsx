@@ -14,6 +14,7 @@ import {
 } from "recharts";
 
 
+
 const MySwal = withReactContent(Swal)
 
 const AppDetails = () => {
@@ -28,6 +29,7 @@ const AppDetails = () => {
 
 
     const handleInstall = id => {
+        addToStoreDb(id);
         // Stored woth Id
         // where to store
         // array or collection
@@ -44,47 +46,47 @@ const AppDetails = () => {
 
 
     return (
-        <div className='md:max-w-[1100px] mx-auto card bg-base-100 shadow-lg border-gray-200 mt-10'>
+        <div className='mx-5 md:max-w-[1100px] md:mx-auto card bg-base-100 shadow-lg border-gray-200 p-5 mt-3 md:mt-10'>
             <div className=" flex flex-col md:flex-row bg-base-100 shadow-sm">
-                <figure><img src={image} className='w-[350px] h-[350px]' alt="Apps" /></figure>
+                <figure><img src={image} className='w-[250px] h-[250px] md:w-[350px] md:h-[350px]' alt="Apps" /></figure>
 
                 <div className="mt-5 p-4">
                     <h1 className="text-3xl font-bold">{title}</h1>
                     <p className='text-lg text-[#627382]'>{description}</p>
                     <h3 className='text-lg font-normal border-b border-gray-300 pb-2'>Developed by: {companyName}</h3>
-                    <div className="mt-15 gap-5 flex justify-between items-center">
+                    <div className="md:mt-15 mt-5 md:gap-3 flex justify-between items-center">
                         <div className='text-center'>
                             <i class="fa-solid text-[#00d390] text-xl fa-download"></i>
                             <p className='text-lg'>Downloads</p>
-                            <p className="text-black font-bold text-4xl"> {downloads}</p>
+                            <p className="text-black font-bold text-2xl md:text-4xl"> {downloads}</p>
                         </div>
                         <div className='text-center'>
                             <i class="fa-solid fa-star text-[#FF8811] text-xl"></i>
-                            <p className='text-lg'>Average Ratings</p>
-                            <p className="text-black font-bold  text-4xl"> {ratingAvg}</p>
+                            <p className='text-lg'>Ratings</p>
+                            <p className="text-black font-bold text-2xl md:text-4xl"> {ratingAvg}</p>
                         </div>
                         <div className='text-center'>
                             <i class="fa-solid fa-thumbs-up text-[#FF8811] text-xl"></i>
-                            <p className='text-lg'>Total Reviews</p>
-                            <p className="text-black font-bold  text-4xl"> {reviews}</p>
+                            <p className='text-lg'>Reviews</p>
+                            <p className="text-black font-bold  text-2xl md:text-4xl"> {reviews}</p>
                         </div>
                     </div>
                     <div className="card-actions mt-5">
 
-                        <button onClick={() => handleInstall(id)} className="btn text-2xl font-bold rounded-lg text-black bg-[#00d390]">Install ({size}MB)</button>
+                        <button onClick={() => handleInstall(id)} className="btn text-2xl font-bold rounded-lg text-black bg-[#00d390] mx-auto">Install ({size}MB)</button>
                     </div>
                 </div>
             </div>
 
             {ratingsData && (
-                <div className="p-4 mt-6">
-                    <h2 className="text-2xl font-semibold mb-4">User Ratings Breakdown</h2>
+                <div className="mt-2">
+                    <h2 className="p-4 text-2xl font-semibold">User Ratings Breakdown</h2>
                     <div className="w-full h-80">
                         <ResponsiveContainer>
                             <BarChart
                                 data={sortedRatings}
                                 layout="vertical"  
-                                margin={{ top: 20, right: 30, left: 20, bottom: 5 }}
+                                margin={{ top: 20, right: 10, left: 5, bottom: 5 }}
                             >
                                 <CartesianGrid strokeDasharray="3 3" />
                                 <XAxis type="number" /> 
@@ -105,7 +107,7 @@ const AppDetails = () => {
             )}
 
 
-            <div className='p-4 '>
+            <div className=' '>
                 <h2 className='text-2xl font-semibold'>Description</h2>
                 <p className='mt-3 text-lg text-[#627382] text-justify'>{appDetails}</p>
             </div>

@@ -1,13 +1,13 @@
 import React from 'react';
 
 const InstalledAppCard = ({ appData, onUninstall }) => {
-    const { image, title, description, downloads, ratingAvg,size,id } = appData
+    const { image, title, description, downloads, ratingAvg, size, id } = appData
     return (
         <div className='border border-gray-300 rounded-xl flex flex-col md:flex-row justify-between items-center md:mt-5 md:mx-5 md:px-4 mx-auto'>
             <div className='flex justify-between items-center gap-7 '>
                 <figure className="w-[100px] h-[100px] md:w-[150px] md:h-[150px] mx-auto mt-2">
-                        <img className="md:h-[150px]" src={image} alt="Shoes" />
-                    </figure>
+                    <img className="md:h-[150px]" src={image} alt="Apps" />
+                </figure>
                 <div className=" md:card-body md:m-5">
                     <h2 className="card-title">{title} <span className='text-sm hidden md:block text-gray-600'>: {description}</span></h2>
                     <div className="md:card-actions gap-3 flex items-center mt-2">
@@ -17,12 +17,7 @@ const InstalledAppCard = ({ appData, onUninstall }) => {
                     </div>
                 </div>
             </div>
-            <button
-                className="mb-5 md:mb-1 btn rounded-lg text-white bg-[#00d390]"
-                onClick={() => onUninstall(id)}
-            >
-                Uninstall
-            </button>
+            <button className="mb-5 md:mb-1 btn rounded-lg text-white bg-[#00d390]"onClick={() => onUninstall(id)}>Uninstall</button>
         </div>
     );
 };

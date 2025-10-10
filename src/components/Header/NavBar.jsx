@@ -31,7 +31,7 @@ const NavBar = () => {
                 </ul>
             </div>
             <div className="navbar-end">
-                <a className="btn text-white [background:linear-gradient(125.07deg,rgba(99,46,227,1),rgba(159,98,242,1)_100%)]" href="https://github.com/t-nijum?tab=repositories"><i class="fa-brands fa-github"></i> Contribute</a>
+                <a className="btn text-white [background:linear-gradient(125.07deg,rgba(99,46,227,1),rgba(159,98,242,1)_100%)]" href="https://github.com/dashboard"><i className="fa-brands fa-github"></i> Contribute</a>
             </div>
         </div>
     );

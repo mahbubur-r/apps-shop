@@ -1,3 +1,5 @@
+import { toast } from "react-toastify";
+
 const getInstalledApp = ()=>{
     const installedAppStr = localStorage.getItem('installedApp');
     if (installedAppStr){
@@ -13,7 +15,7 @@ const getInstalledApp = ()=>{
 const addToStoreDb = (id) =>{
     const installedAppData = getInstalledApp();
     if(installedAppData.includes(id)){
-        alert('Already Installed')
+        toast('Already exist this app!')
     }
     else{
         installedAppData.push(id);
@@ -24,7 +26,7 @@ const addToStoreDb = (id) =>{
 }
 const removeFromStoreDb = (id) => {
     const installedAppData = getInstalledApp();
-    const updatedData = installedAppData.filter(appId => appId !== id);
+    const updatedData = installedAppData.filter(appId => parseInt(appId) !== parseInt(id));
     localStorage.setItem('installedApp', JSON.stringify(updatedData));
 };
 export {addToStoreDb, getInstalledApp, removeFromStoreDb}
